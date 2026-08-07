@@ -81,6 +81,7 @@ Good old manual searching is the only way as far as I know. In [this paper](http
 4. Search for title in 4 databases (Pubmed, Crossref, openAlex, Scholar)
 
 In general it is a tedious job for reviewers, it would be great if journals would spot those at submission rather than doing peer review.
+
 ---
 
 ### Are journals/foundations using AI for reviewing papers/grants? How are they planning to use it?
