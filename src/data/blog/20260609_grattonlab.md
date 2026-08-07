@@ -1,7 +1,7 @@
 ---
 title: "AI in Research: Q&A from a Zoom visit to Gratton Lab"
 author: Enrico Glerean
-pubDatetime: 2026-06-09T00:00:00.0000
+pubDatetime: 2026-08-07T00:00:00.0000
 slug: gratton-lab-ai-talk-2026
 featured: false
 draft: false
