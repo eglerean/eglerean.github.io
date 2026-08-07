@@ -34,7 +34,7 @@ If the work I am doing is work that I could easily do in public (e.g. using a gi
 
 ### Where are you using AI comfortably, and where not? (Enrico's own AI disclosure)
 
-My rule of thumb is a 2x2 matrix: expertise X risk: if what I delegate to the AI is a task that I am good at, then I know that it is fast and reliable for me to verify its accuracy. If I delegate to the AI a task that I do not have the competence to review (e.g. an overview of the literature on a topic I know almost nothing about), then I just treat it as a fun companion to brainstorm with, getting me started with suggestions and then move to read real sources.
+My rule of thumb is a 2x2 matrix: expertise X risk: if what I delegate to the AI is a task that I am good at, then I know that it is fast and reliable for me to verify its accuracy. If I delegate to the AI a task that I do not have the competence to review (e.g. an overview of the literature on a topic I know almost nothing about), then I just treat it as a tool to brainstorm with, getting me started with suggestions and then move to read real sources.
 
 |  | **Low expertise** (I know very little about the topic) | **High expertise** (I know a lot about the topic) |
 |---|---|---|
