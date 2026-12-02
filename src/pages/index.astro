@@ -4,6 +4,7 @@ import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Socials from "@/components/Socials.astro";
+import RecentOutputs from "@/components/RecentOutputs.astro";
 import LinkButton from "@/components/LinkButton.astro";
 import Card from "@/components/Card.astro";
 import Hr from "@/components/Hr.astro";
@@ -83,6 +84,13 @@ const recentPosts = sortedPosts.filter(() => true);
           </div>
         )
       }
+    </section>
+
+    <Hr />
+
+    <section id="recent-outputs" class="pt-8 pb-6">
+      <h2 class="text-2xl font-semibold tracking-wide">Recent work</h2>
+      <RecentOutputs />
     </section>
 
     <Hr />
