@@ -87,6 +87,13 @@ export const OUTPUTS: Output[] = [
     date: "2026-09-17",
     thumb: "/assets/thumbs/sciresgdpr.webp",
   },
+  {
+    type: "tools",
+    title: "Research Ethics Course explorer",
+    href: "https://eglerean.github.io/ethicscourse/",
+    date: "2026-10-22",
+    thumb: "/assets/thumbs/ethicscourse.webp",
+  },
 
   // Videos
   {
